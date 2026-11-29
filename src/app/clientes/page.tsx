@@ -51,11 +51,16 @@ async function ListaClientes() {
     return (
         <ul className="mt-6 flex flex-col gap-3">
             {clientes.map((cliente) => (
-                <li key={cliente.id} className="rounded-2xl border-2 border-rosa px-4 py-3">
-                    <p className="font-semibold">{cliente.nombre}</p>
-                    <p className="text-sm">
-                        {cliente.telefono ?? "Sin teléfono"} · Comisión {cliente.comision}%
-                    </p>
+                <li key={cliente.id}>
+                    <Link
+                        href={`/clientes/${cliente.id}`}
+                        className="block rounded-2xl border-2 border-rosa px-4 py-3"
+                    >
+                        <p className="font-semibold">{cliente.nombre}</p>
+                        <p className="text-sm">
+                            {cliente.telefono ?? "Sin teléfono"} · Comisión {cliente.comision}%
+                        </p>
+                    </Link>
                 </li>
             ))}
         </ul>
