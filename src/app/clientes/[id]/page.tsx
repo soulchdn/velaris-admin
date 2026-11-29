@@ -53,7 +53,15 @@ async function DatosCliente({ params }: { params: Promise<{ id: string }> }) {
 
     return (
         <>
-            <h1 className="mt-4 text-2xl font-semibold">{cliente.nombre}</h1>
+            <div className="mt-4 flex items-center justify-between gap-4">
+                <h1 className="text-2xl font-semibold">{cliente.nombre}</h1>
+                <Link
+                    href={`/clientes/${cliente.id}/editar`}
+                    className="rounded-2xl bg-rosa px-4 py-2 font-semibold text-carbon"
+                >
+                    Editar
+                </Link>
+            </div>
             <ul className="mt-6 flex flex-col gap-3">
                 {datos.map(([titulo, valor]) => (
                     <li key={titulo}>
