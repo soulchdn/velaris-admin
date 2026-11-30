@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FormularioCliente } from "./formulario";
+import { FormularioCliente } from "../formulario";
 
 export default function PaginaNuevoCliente() {
     return (

@@ -5,7 +5,7 @@
 // Corre en el navegador, porque muestra los errores y cambia el botón mientras se guarda.
 
 import { useActionState } from "react";
-import { crearCliente, editarCliente } from "../actions";
+import { crearCliente, editarCliente } from "./actions";
 
 const estiloCaja = "rounded-2xl border-2 border-rosa px-4 py-3 outline-none focus:border-rosa-viejo";
 

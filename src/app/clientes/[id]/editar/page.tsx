@@ -2,7 +2,7 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { connection } from "next/server";
 import { createClient } from "@/lib/supabase/server";
-import { FormularioCliente } from "@/app/clientes/nuevo/formulario";
+import { FormularioCliente } from "@/app/clientes/formulario";
 
 // La página /clientes/[id]/editar: el formulario lleno con los datos del cliente.
 
