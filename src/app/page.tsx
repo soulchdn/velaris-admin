@@ -5,7 +5,7 @@ import { cerrarSesion } from "./login/actions";
 // Secciones a ser construidas
 const secciones = [
   { nombre: "Clientes", direccion: "/clientes" },
-  { nombre: "Libros", direccion: null },
+  { nombre: "Libros", direccion: "/libros" },
   { nombre: "Ventas", direccion: null },
   { nombre: "Pagos", direccion: null },
   { nombre: "Entregas", direccion: null },
